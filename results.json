@@ -1,0 +1,39 @@
+{
+  "dataset_name": "Heart Disease Dataset (UCI / Kaggle - johnsmith88)",
+  "num_samples": "1025",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "accuracy_scratch": "0.8244",
+  "accuracy_sklearn": "0.8293",
+  "selected_features": [
+    "age",
+    "sex",
+    "cp",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "removed_features": [
+    "exang",
+    "oldpeak",
+    "trestbps"
+  ],
+  "observations": "Mixed Na\u00efve Bayes (from scratch) achieved 0.8244 accuracy using Bernoulli likelihoods for binary features (sex, fbs, exang) and Gaussian for others. sklearn GaussianNB achieved 0.8293. The difference (0.0049) reflects the mixed vs pure Gaussian treatment of binary features. Removing correlated features (exang, oldpeak, trestbps) had minor accuracy impact, confirming NB is robust to mild feature correlation. Information flow analysis showed clear causal, evidential, and explaining-away effects using chest pain (cp), heart disease (target), and exercise angina (exang)."
+}
